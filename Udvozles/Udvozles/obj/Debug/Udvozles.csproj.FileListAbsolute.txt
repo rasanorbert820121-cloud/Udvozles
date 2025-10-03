@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.exe.config
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.exe
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\bin\Debug\Udvozles.pdb
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.exe
+C:\Users\tanulo\source\repos\Udvozles\Udvozles\obj\Debug\Udvozles.pdb
